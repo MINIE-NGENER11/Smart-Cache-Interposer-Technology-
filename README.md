@@ -1,4 +1,4 @@
-# SCIT v3.1 — Chiplet-Cache Architecture, MIV M3D LPDDR IGZO & Modular Packaging ( Smart Cache Interposser Technology ) 
+# SCIT v3.1 — Chiplet-Cache Architecture, MIV M3D LPDDR IGZO & Modular Packaging ( Smart Cache Interposer Technology ) 
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
