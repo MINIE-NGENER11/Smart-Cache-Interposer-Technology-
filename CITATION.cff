@@ -4,8 +4,8 @@ title: "SCIT: Smart Cache Interposer Technology (Open-Source 3D Chiplet Packagin
 version: "3.1.0"
 date-released: "2026-12-24"
 license: "CC-BY-4.0"
-url: "https://github.com"
-repository-code: "https://github.com"
+url: "https://github.com/MINIE-NGENER11/Scit"
+repository-code: "https://github.com/MINIE-NGENER11"
 authors:
   - alias: "MINIE-NGENER11"
 abstract: >
