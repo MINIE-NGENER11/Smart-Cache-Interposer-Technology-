@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or reference the SCIT architecture in your research or design, please cite it using these metadata."
+title: "SCIT: Smart Cache Interposer Technology (Open-Source 3D Chiplet Packaging & Interconnect Architecture Suite)"
+version: "3.1.0"
+date-released: "2026-12-24"
+license: "CC-BY-4.0"
+url: "https://github.com"
+repository-code: "https://github.com"
+authors:
+  - alias: "MINIE-NGENER11"
+abstract: >
+  SCIT (Smart Cache Interposer Technology) is an open-source 3D chiplet packaging,
+  memory hierarchy, and interconnect architecture suite combining EMIB, X3D, M3D LPDDR IGZO
+  with a monocrystalline Si Base Die, MIV interconnects, coaxially shielded TSV islands,
+  segmented SCIT-C cache tiles, and the Brocken control loop.
+keywords:
+  - 3d-packaging
+  - chiplet-architecture
+  - interconnect
+  - m3d
+  - igzo
+  - tsv
+  - memory-hierarchy
